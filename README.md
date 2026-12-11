@@ -23,7 +23,7 @@ AI-based ranking of candidate genes for recessive disease within runs of homozyg
 
 - Top-5 is 97-99% for Models A and B.
 - ROH features added no measurable gain (change in Top-1 -0.2 and +0.3 points, paired Wilcoxon p 0.37 and 0.61).
-- The first, unmatched benchmark gave 98% Top-1 but was biased (94% of inserted variants had CADD >= 20 vs 1% of background); it was rebuilt with matched decoys.
+- The first, unmatched benchmark was biased (94% of inserted variants had CADD >= 20 vs 1% of background); it was rebuilt with matched decoys.
 
 ![Final benchmark, unseen genes](figures/f3_unseen.png)
 
