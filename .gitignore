@@ -1,0 +1,6 @@
+*.vcf
+*.vcf.gz
+*.bed
+*.gz
+*.zip
+__pycache__/
