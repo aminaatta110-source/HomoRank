@@ -1,0 +1,14 @@
+,,n,n,top1,top1,top5,top5,top10,top10,MRR,MRR
+,,mean,std,mean,std,mean,std,mean,std,mean,std
+split,method,,,,,,,,,,
+person-level,CADD_only,615.0,0.0,0.049,0.007,0.724,0.013,0.957,0.005,0.305,0.009
+person-level,Model_A,615.0,0.0,0.625,0.023,0.975,0.004,1.0,0.0,0.768,0.012
+person-level,Model_A_noCADD,615.0,0.0,0.425,0.02,0.941,0.008,0.998,0.002,0.625,0.012
+person-level,Model_B,615.0,0.0,0.595,0.021,0.977,0.003,1.0,0.0,0.747,0.014
+person-level,Model_B_noCADD,615.0,0.0,0.43,0.015,0.938,0.012,0.997,0.001,0.627,0.012
+person-level,Random,615.0,0.0,0.011,0.003,0.042,0.006,0.083,0.01,0.047,0.002
+person-level,Rule_hom_x_CADD,615.0,0.0,0.527,0.023,0.985,0.003,1.0,0.001,0.714,0.015
+unseen-gene+variant,Model_A,615.0,0.0,0.573,0.034,0.971,0.008,1.0,0.0,0.73,0.019
+unseen-gene+variant,Model_A_noCADD,615.0,0.0,0.417,0.022,0.944,0.014,0.997,0.001,0.621,0.014
+unseen-gene+variant,Model_B,615.0,0.0,0.572,0.018,0.966,0.009,1.0,0.001,0.728,0.013
+unseen-gene+variant,Model_B_noCADD,615.0,0.0,0.416,0.012,0.94,0.014,0.996,0.002,0.621,0.009

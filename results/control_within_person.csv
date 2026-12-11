@@ -1,0 +1,13 @@
+version,feature,persons_with_decoys,pairs,P_true_higher_than_decoy
+all,max_cadd_hom,548,1664,0.668
+all,min_af,548,1664,0.534
+all,n_rare_var,548,1664,0.471
+all,roh_kb,548,1664,0.511
+tight,max_cadd_hom,420,906,0.554
+tight,min_af,420,906,0.507
+tight,n_rare_var,420,906,0.443
+tight,roh_kb,420,906,0.485
+strict,max_cadd_hom,496,1349,0.698
+strict,min_af,496,1349,0.544
+strict,n_rare_var,496,1349,0.411
+strict,roh_kb,496,1349,0.483

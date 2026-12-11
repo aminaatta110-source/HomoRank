@@ -1,0 +1,5 @@
+role,n_rare_var,n_hom_var,max_cadd,max_cadd_hom,max_impact,n_lof,n_missense,min_af,roh_kb,n_rows
+background,1.0,0.0,4.145,0.0,0.0,0.0,0.0,0.002,1337.6,79967
+het_clinvar_decoy,1.0,0.0,34.0,0.0,3.0,1.0,0.0,0.002,1312.538,1121
+hom_matched_decoy,1.0,1.0,26.3,26.3,2.0,0.0,1.0,0.002,1312.522,1448
+true,1.0,1.0,26.7,26.7,2.0,0.0,1.0,0.002,1295.852,615
