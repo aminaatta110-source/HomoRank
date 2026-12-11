@@ -10,8 +10,25 @@ AI-based ranking of candidate genes for recessive disease within runs of homozyg
 5. One row per person per gene (`step6_gene_table.py`).
 6. Benchmark: real ClinVar pathogenic variants inserted into controls, matched benign decoys, gradient-boosted ranker (Model A variant-only, Model B variant + ROH).
 
-## Main results (simulated benchmark)
-Top-1: Model A 55-63% (50-59% on unseen genes); CADD alone 7-10%; rule (hom x CADD) 45-53%; random 1%. Top-5 about 98%. ROH features added no measurable gain (paired p 0.18-0.61).
+## Main results (simulated benchmark, Top-1 %)
+
+| Method | Matched CADD +/-3 | Matched CADD +/-1 |
+|---|---|---|
+| Random | 1 | 1 |
+| CADD only | 10 | 7 |
+| Rule (homozygous x CADD) | 45 | 53 |
+| **Model A** (variant-only), person split / unseen genes | **55 / 50** | **63 / 59** |
+| Model B (variant + ROH), person split / unseen genes | 53 / 50 | 61 / 59 |
+| Model A without CADD | 36 | 54 |
+
+- Top-5 is about 98-99% for Models A and B.
+- ROH features added no measurable gain (change in Top-1 -1.4 to +0.3 points, paired Wilcoxon p 0.18-0.61).
+- The first, unmatched benchmark gave 98% Top-1 but was biased (94% of inserted variants had CADD >= 20 vs 1% of background); it was rebuilt with matched decoys.
+
+![Final benchmark](figures/f3.png)
+![Unseen genes](figures/f4.png)
+
+Full draft paper: [docs/Research_paper_draft_full.pdf](docs/Research_paper_draft_full.pdf)
 
 ## Layout
 - `scripts/` pipeline and benchmark code (`step4_*`, `step6_*`, `step7_*`)
